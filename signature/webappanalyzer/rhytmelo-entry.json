@@ -1,0 +1,18 @@
+{
+  "Rhytmelo": {
+    "cats": [
+      19
+    ],
+    "description": "Rhytmelo is a digital agency that designs and builds websites and Shopify stores.",
+    "dom": "a[data-rhytmelo='credit']",
+    "icon": "Rhytmelo.svg",
+    "js": {
+      "Rhytmelo.version": "^([\\d.]+)$\\;version:\\1"
+    },
+    "meta": {
+      "designer": "^Rhytmelo$"
+    },
+    "scriptSrc": "//cdn\\.rhytmelo\\.com/rhytmelo\\.js",
+    "website": "https://rhytmelo.com"
+  }
+}
