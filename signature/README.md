@@ -34,3 +34,4 @@ Add each site here as it goes live; the pull request needs this list.
 
 | Site | Platform | Added |
 |------|----------|-------|
+| https://beebliss.co.in | Shopify (theme BeeBliss/rhytmelo-theme-fastr) | 2026-12-18 |

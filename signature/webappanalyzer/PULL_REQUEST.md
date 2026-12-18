@@ -24,7 +24,7 @@
 **Domain ownership:** `cdn.rhytmelo.com` is served by GitHub Pages from https://github.com/rhytmelo/our-own-cdn (CNAME file in the repo), owned by the Rhytmelo GitHub organisation.
 
 **Sites using it**
-1.
+1. https://beebliss.co.in
 2.
 3.
 4.
